@@ -60,6 +60,8 @@ pip install -r requirements.txt
 
 ### GeoVesselMOT Dataset
 
+**Download (Baidu Netdisk):** https://pan.baidu.com/s/1baV5wJnglh6XhrVO5As5BA?pwd=6a4f
+
 Arrange the GeoVesselMOT sequences as follows. Sequence names must use the `geovesselmot-XX` form.
 
 ```text
